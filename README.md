@@ -48,6 +48,13 @@
 
 - **TGEO** · A planned Python module that brings geophysical computation into one place, from data processing and forward modeling to inversion and visualization.
 
+## 📚 Study repositories
+
+| Repository | Description |
+| --- | --- |
+| [**PPrerp (Placement Preparation)**](https://github.com/tuhinbidyanta/PPrerp) | Structured campus placement preparation covering quantitative aptitude, data interpretation, logical and non-verbal reasoning, geophysics, unconventional reservoirs, and oil & gas technical questions. |
+| [**Geophysics**](https://github.com/tuhinbidyanta/Geophysics) | Organized geophysics study notes covering seismic acquisition, data formats, processing, interpretation, well logging, and formation evaluation. |
+
 ## ⚙️ Tools I use
 
 <p>
