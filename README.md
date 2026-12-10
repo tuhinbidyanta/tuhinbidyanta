@@ -54,6 +54,7 @@
 | --- | --- |
 | [**PPrerp (Placement Preparation)**](https://github.com/tuhinbidyanta/PPrerp) | Structured campus placement preparation covering quantitative aptitude, data interpretation, logical and non-verbal reasoning, geophysics, unconventional reservoirs, and oil & gas technical questions. |
 | [**Geophysics**](https://github.com/tuhinbidyanta/Geophysics) | Organized geophysics study notes covering seismic acquisition, data formats, processing, interpretation, well logging, and formation evaluation. |
+| [**GSI**](https://github.com/tuhinbidyanta/GSI) | Syllabus and study notes for the 2027 Combined Geo-Scientist Preliminary Examination, covering General Studies and Geophysics. |
 
 ## ⚙️ Tools I use
 
