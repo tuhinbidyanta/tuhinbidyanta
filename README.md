@@ -6,6 +6,7 @@
   <p><strong>M.Sc. (Tech) in Applied Geophysics · IIT (ISM) Dhanbad · Class of 2027</strong></p>
   <p>I build Python tools for interpreting seismic, well-log, and geospatial data. My dissertation focuses on building initial velocity models for multiscale full-waveform inversion.</p>
   <p>
+    <a href="https://l1nq.com/7vk8zo2"><img src="https://img.shields.io/badge/Portfolio-3F84A2?style=for-the-badge" alt="Portfolio"></a>
     <a href="https://www.linkedin.com/in/tuhin-bidyanta/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
     <a href="https://github.com/tuhinbidyanta?tab=repositories"><img src="https://img.shields.io/badge/Explore_repositories-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore repositories"></a>
   </p>
